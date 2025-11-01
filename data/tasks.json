@@ -1,0 +1,138 @@
+[
+  {
+    "name": "👨‍💻 Sahil Johari Sir",
+    "tasks": [
+      {
+        "text": "Integrate Time Table APIs",
+        "done": false
+      },
+      {
+        "text": "Fix Frontend for it",
+        "done": false
+      }
+    ]
+  },
+  {
+    "name": "👨‍💻 Samarth",
+    "tasks": [
+      {
+        "text": "Integrate Exam APIs",
+        "done": false
+      },
+      {
+        "text": "addExam",
+        "done": false
+      },
+      {
+        "text": "getAllExams",
+        "done": false
+      },
+      {
+        "text": "createExam",
+        "done": false
+      },
+      {
+        "text": "createExam",
+        "done": false
+      },
+      {
+        "text": "createExamSchedule",
+        "done": false
+      },
+      {
+        "text": "getExamTimetable",
+        "done": false
+      },
+      {
+        "text": "getExamScheduleById",
+        "done": false
+      },
+      {
+        "text": "getAllScheduledExams",
+        "done": false
+      },
+      {
+        "text": "autoScheduleExam",
+        "done": false
+      },
+      {
+        "text": "Undo upload button in class integrate student import api",
+        "done": false
+      }
+    ]
+  },
+  {
+    "name": "👨‍💻 Yash",
+    "tasks": [
+      {
+        "text": "fix yearly scholarship",
+        "done": false
+      },
+      {
+        "text": "Fix search filter query",
+        "done": false
+      },
+      {
+        "text": "integrate remove scholarship button",
+        "done": false
+      },
+      {
+        "text": "integrate remove scholarship api",
+        "done": false
+      },
+      {
+        "text": "create import apis",
+        "done": false
+      },
+      {
+        "text": "create search apis",
+        "done": false
+      },
+      {
+        "text": "create delete teacher apis",
+        "done": false
+      }
+    ]
+  },
+  {
+    "name": "👩‍💻 Prachi",
+    "tasks": [
+      {
+        "text": "Hide Dashboard",
+        "done": false
+      },
+      {
+        "text": "Hide Attendance",
+        "done": false
+      },
+      {
+        "text": "Hide Settings",
+        "done": false
+      },
+      {
+        "text": "In edit student form remove - roll no ",
+        "done": false
+      },
+      {
+        "text": "Hide import",
+        "done": false
+      },
+      {
+        "text": "Hide top search bar",
+        "done": false
+      },
+      {
+        "text": "make section and grade filter seprate",
+        "done": false
+      },
+      {
+        "text": "Integrate new search query api in filter section",
+        "done": false
+      },
+      {
+        "text": "Integrate delete teacher api",
+        "done": false
+      }
+    ]
+  }
+]
